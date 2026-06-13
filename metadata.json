@@ -1,0 +1,6 @@
+{
+  "name": "Future Fly Academy",
+  "description": "A futuristic aviation, aerodynamics, and aerospace engineering study platform powered by AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
